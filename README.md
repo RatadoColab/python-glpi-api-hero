@@ -20,7 +20,7 @@ changing the code that uses the library.
 
 This release is a complete rebuild for GLPI 10. The library no longer depends on another GLPI package, covers the
 item types of every GLPI menu, and uses new method names. If you used version 0.1, read the
-[migration guide](docs/migration.md) first. The full list of changes is in [CHANGELOG.md](CHANGELOG.md).
+[migration guide](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/migration.md) first. The full list of changes is in [CHANGELOG.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/CHANGELOG.md).
 
 ## Installation
 
@@ -55,17 +55,17 @@ with Glpi.session("https://glpi.example.org/apirest.php", "APP_TOKEN", user_toke
 
 | Document | Content |
 |---|---|
-| [docs/getting-started.md](docs/getting-started.md) | Installation, sessions, profiles and entities |
-| [docs/exceptions.md](docs/exceptions.md) | The errors the library raises and how to handle them |
-| [docs/core.md](docs/core.md) | Generic operations shared by every item type |
-| [docs/assets.md](docs/assets.md) | Computers, monitors, printers, network equipment and other assets |
-| [docs/assistance.md](docs/assistance.md) | Tickets, changes, problems and recurrent items |
-| [docs/management.md](docs/management.md) | Contracts, suppliers, documents, domains, licenses and more |
-| [docs/tools.md](docs/tools.md) | Projects, reminders, knowledge base, reservations |
-| [docs/administration.md](docs/administration.md) | Users, groups, entities and profiles |
-| [docs/dropdowns.md](docs/dropdowns.md) | Locations, categories, statuses and manufacturers |
-| [docs/components.md](docs/components.md) | Components such as SIM cards |
-| [docs/migration.md](docs/migration.md) | What changed from the 0.1 releases |
+| [docs/getting-started.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/getting-started.md) | Installation, sessions, profiles and entities |
+| [docs/exceptions.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/exceptions.md) | The errors the library raises and how to handle them |
+| [docs/core.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/core.md) | Generic operations shared by every item type |
+| [docs/assets.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/assets.md) | Computers, monitors, printers, network equipment and other assets |
+| [docs/assistance.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/assistance.md) | Tickets, changes, problems and recurrent items |
+| [docs/management.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/management.md) | Contracts, suppliers, documents, domains, licenses and more |
+| [docs/tools.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/tools.md) | Projects, reminders, knowledge base, reservations |
+| [docs/administration.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/administration.md) | Users, groups, entities and profiles |
+| [docs/dropdowns.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/dropdowns.md) | Locations, categories, statuses and manufacturers |
+| [docs/components.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/components.md) | Components such as SIM cards |
+| [docs/migration.md](https://github.com/RatadoColab/python-glpi-api-hero/blob/main/docs/migration.md) | What changed from the 0.1 releases |
 
 ## Examples
 
